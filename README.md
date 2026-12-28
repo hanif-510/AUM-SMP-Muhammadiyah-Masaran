@@ -56,11 +56,24 @@ Website: http://localhost:3000, dokumentasi API: http://localhost:8000/api/docs/
 ## Deployment dan URL produksi
 | Komponen | URL | Platform | Alasan |
 |---|---|---|---|
-| Frontend | `belum di-deploy` | Vercel / Render / Railway | Mudah untuk Vite + React dan mendukung domain kustom HTTPS |
-| Backend API | `belum di-deploy` | Render / Railway | Mendukung Dockerfile backend Django + Gunicorn |
-| Swagger Docs | `belum di-deploy` (`/api/docs/`) | Sama dengan Backend | Dokumentasi otomatis dari `drf-spectacular` |
-| Database | - | Supabase / Neon (PostgreSQL) | PostgreSQL terkelola dengan tier gratis |
+| Frontend | https://smpmuh2masaran-web.vercel.app | Vercel | Gratis tanpa kartu, dukungan bawaan Vite + React & HTTPS |
+| Backend API | https://smpmuh2masaran-api.vercel.app | Vercel | Gratis tanpa kartu, serverless Python (`@vercel/python`) |
+| Swagger Docs | https://smpmuh2masaran-api.vercel.app/api/docs/ | Vercel | Dokumentasi otomatis dari `drf-spectacular` |
+| Database | - | Supabase (PostgreSQL) | PostgreSQL terkelola dengan tier gratis |
 | Object Storage | - | Supabase Storage (S3) | Menyimpan gambar unggahan secara permanen saat redeploy |
+
+## Domain dan DNS
+- **Registrar**: `belum diisi`
+- **Domain**: `belum diisi` (mis. `domainmu.my.id`)
+
+| Type | Name / Host | Value / Target | Keterangan |
+|---|---|---|---|
+| `CNAME` | `smpmuh2masaran` | `cname.vercel-dns.com` | Frontend (Vercel) |
+
+## Environment Variable
+Daftar lengkap nama variabel tanpa nilai rahasia ada di [backend/.env.example](backend/.env.example) dan [frontend/.env.example](frontend/.env.example):
+- **Backend**: `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `CSRF_TRUSTED_ORIGINS`, `CORS_ALLOWED_ORIGINS`, `DATABASE_URL`, `S3_BUCKET`, `S3_ENDPOINT_URL`, `S3_REGION`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`.
+- **Frontend**: `VITE_API_URL`.
 
 ## Penyimpanan token
 Token JWT disimpan di `sessionStorage`, sehingga hilang saat tab ditutup. Risikonya, token bisa dicuri jika ada celah XSS. Saat access token kedaluwarsa, frontend memintanya lagi memakai refresh token. Jika refresh gagal, pengguna diarahkan ke `/masuk`.

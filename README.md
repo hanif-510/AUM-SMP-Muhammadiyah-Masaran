@@ -11,7 +11,7 @@ Tugas 2 mata kuliah Pemrograman Web berbasis Framework (TIF1336). Bukan website 
 ## Teknologi
 - Backend: Django, Django REST Framework, JWT (simplejwt), drf-spectacular
 - Frontend: Vite + React, React Router
-- Database: SQLite (pengembangan), PostgreSQL (Docker dan produksi)
+- Database: SQLite (pengembangan), PostgreSQL (Docker dan produksii)
 
 ## Arsitektur
 ```mermaid

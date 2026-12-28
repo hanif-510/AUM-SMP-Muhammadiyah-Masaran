@@ -68,7 +68,7 @@ Website: http://localhost:3000, dokumentasi API: http://localhost:8000/api/docs/
 
 | Type | Name / Host | Value / Target | Keterangan |
 |---|---|---|---|
-| `CNAME` | `smpmuh2masaran` | `cname.vercel-dns.com` | Frontend (Vercel) |
+| `CNAME` | `smpmuh2masaran` | `37126c68be6cf0ae.vercel-dns-017.com` | Frontend (Vercel) |
 
 ## Environment Variable
 Daftar lengkap nama variabel tanpa nilai rahasia ada di [backend/.env.example](backend/.env.example) dan [frontend/.env.example](frontend/.env.example):

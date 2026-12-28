@@ -50,7 +50,8 @@ Token JWT disimpan di `sessionStorage`, sehingga hilang saat tab ditutup. Risiko
 ## Sumber data
 | Data | Sumber | Tanggal diambil |
 |---|---|---|
-| belum tersedia | | |
+| Visi dan Misi SMP Muhammadiyah 2 Masaran | https://smpmuh2masaran.sch.id/read/3/visi-dan-misi | 28 Desember 2026 |
+| Tentang, sejarah, alamat, pengurus, layanan, berita, agenda | belum tersedia | - |
 
 ## Atribusi
 Logo Muhammadiyah: K. H. Siradj Dahlan, vektor oleh Hibensis, via Wikimedia Commons, lisensi CC BY-SA 4.0.

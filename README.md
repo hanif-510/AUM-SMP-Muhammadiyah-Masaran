@@ -6,7 +6,7 @@ Tugas 2 mata kuliah Pemrograman Web berbasis Framework (TIF1336). Bukan website 
 | Nama | NIM | Kontribusi |
 |---|---|---|
 | Hanif | L200240048 | Backend, frontend, Docker |
-| Fatkhul | L | ISI KONTRIBUSI |
+| Fatkhul | L2 | ISI KONTRIBUSI |
 
 ## Teknologi
 - Backend: Django, Django REST Framework, JWT (simplejwt), drf-spectacular

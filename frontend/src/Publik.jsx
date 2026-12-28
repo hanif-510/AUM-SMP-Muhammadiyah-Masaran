@@ -15,7 +15,7 @@ export function NotFound() {
   return <><h1>404</h1><p>Halaman tidak ditemukan. <Link to="/">Kembali ke beranda</Link></p></>
 }
 function Data({ q, children }) {
-  if (q.loading) return <p>Memuat...</p>
+  if (q.loading || (!q.error && !q.data)) return <p>Memuat...</p>
   if (q.error?.status === 404) return <NotFound />
   if (q.error) return <p className="err">Data tidak bisa diambil. <button onClick={q.reload}>Coba lagi</button></p>
   return children(q.data)
@@ -35,8 +35,11 @@ const Daftar = ({ path, kartu, maks }) => {
 export function Beranda() {
   useJudul('Beranda')
   return <Data q={useApi('profil/')}>{(p) => <>
-    {p.hero && <img src={p.hero} alt={p.nama} />}<h1>{p.nama}</h1><p>{p.tagline}</p>
-    <div className="grid">{[1, 2, 3].map((i) => <div className="card" key={i}><h2>{p[`angka${i}_nilai`] || '-'}</h2>{p[`angka${i}_label`] || 'Belum tersedia'}</div>)}</div>
+    <div className="hero">
+      <img src={p.hero || '/hero.jpg'} alt={`Kegiatan di ${p.nama}`} />
+      <div><h1>{p.nama}</h1><p>{p.tagline}</p></div>
+    </div>
+    <div className="angka">{[1, 2, 3].map((i) => <div className="card" key={i}><h2>{p[`angka${i}_nilai`] || '-'}</h2>{p[`angka${i}_label`] || 'Belum tersedia'}</div>)}</div>
     <h2>Program</h2><Daftar path="layanan/" kartu={kartuLayanan} maks={3} />
     <h2>Berita terbaru</h2><Daftar path="berita/" kartu={kartuBerita} maks={3} />
     <h2>Agenda mendatang</h2><Daftar path="agenda/?waktu=akan-datang" kartu={kartuAgenda} maks={3} />

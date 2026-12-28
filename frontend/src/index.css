@@ -35,3 +35,17 @@ td { padding:8px 12px; border-bottom:1px solid var(--garis); }
 
 footer { background:var(--tua); color:#e4f0e8; padding:24px max(20px, calc(50% - 520px)); font-size:.9rem; }
 footer a { color:var(--kuning); }header img { background:#fff; border-radius:50%; padding:2px; vertical-align:middle; }
+
+/* Beranda */
+:root { --tua:#0f3a39; --kuning:#e9b44c; }
+nav a { border-radius:999px; padding:6px 16px; }
+
+.hero { position:relative; overflow:hidden; border-radius:16px; min-height:300px; aspect-ratio:900/440; background:var(--tua); }
+.hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:0; }
+.hero div { position:absolute; inset:auto 0 0; padding:80px 28px 22px; background:linear-gradient(transparent, rgba(8,32,32,.95)); }
+.hero h1 { margin:0; color:#fff; }
+.hero p { margin:4px 0 0; color:var(--kuning); font-weight:600; }
+
+.angka { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:16px; margin-top:16px; }
+.angka .card { margin:0; border:0; border-radius:14px; text-align:center; background:var(--tua); color:#fff; }
+.angka h2 { color:var(--kuning); font-size:2rem; }

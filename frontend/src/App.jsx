@@ -9,7 +9,7 @@ export default function App() {
   return (<>
     <header>
       <Link to="/"><img src="/logo.svg" alt="" height="36" onError={(e) => e.target.remove()} /> <b>{p?.nama_singkat || 'SMP Muh 2 Masaran'}</b></Link>
-      <nav>{['profil', 'layanan', 'berita', 'agenda', 'kontak'].map((x) => <NavLink key={x} to={`/${x}`}>{x[0].toUpperCase() + x.slice(1)}</NavLink>)}</nav>
+      <nav><NavLink to="/" end>Beranda</NavLink>{['profil', 'layanan', 'berita', 'agenda', 'kontak'].map((x) => <NavLink key={x} to={`/${x}`}>{x[0].toUpperCase() + x.slice(1)}</NavLink>)}</nav>
     </header>
     <main>
       <Routes>

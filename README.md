@@ -91,7 +91,7 @@ Desember 2026 |
 ## Atribusi
 Logo Muhammadiyah: K. H. Siradj Dahlan, vektor oleh Hibensis, via Wikimedia Commons, lisensi CC BY-SA 4.0.
 
-## Objek
+## Objekk
 | Keterangan | Isi |
 |---|---|
 | Nama | SMP Muhammadiyah 2 Masaran |

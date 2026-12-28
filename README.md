@@ -56,15 +56,15 @@ Website: http://localhost:3000, dokumentasi API: http://localhost:8000/api/docs/
 ## Deployment dan URL produksi
 | Komponen | URL | Platform | Alasan |
 |---|---|---|---|
-| Frontend | https://smpmuh2masaran-web.vercel.app | Vercel | Gratis tanpa kartu, dukungan bawaan Vite + React & HTTPS |
+| Frontend | https://smpmuh2masaran.haniffatkul.my.id | Vercel | Gratis tanpa kartu, dukungan bawaan Vite + React & HTTPS |
 | Backend API | https://smpmuh2masaran-api.vercel.app | Vercel | Gratis tanpa kartu, serverless Python (`@vercel/python`) |
 | Swagger Docs | https://smpmuh2masaran-api.vercel.app/api/docs/ | Vercel | Dokumentasi otomatis dari `drf-spectacular` |
 | Database | - | Supabase (PostgreSQL) | PostgreSQL terkelola dengan tier gratis |
 | Object Storage | - | Supabase Storage (S3) | Menyimpan gambar unggahan secara permanen saat redeploy |
 
 ## Domain dan DNS
-- **Registrar**: `belum diisi`
-- **Domain**: `belum diisi` (mis. `domainmu.my.id`)
+- **Registrar**: DomaiNesia
+- **Domain**: `haniffatkul.my.id`
 
 | Type | Name / Host | Value / Target | Keterangan |
 |---|---|---|---|

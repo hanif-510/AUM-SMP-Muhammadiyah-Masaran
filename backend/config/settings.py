@@ -39,6 +39,7 @@ TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "APP
 DATABASES = {"default": dj_database_url.parse(os.getenv("DATABASE_URL") or f"sqlite:///{BASE_DIR / 'db.sqlite3'}")}
 LANGUAGE_CODE, TIME_ZONE, USE_TZ = "id", "Asia/Jakarta", True
 STATIC_URL, STATIC_ROOT = "/static/", BASE_DIR / "staticfiles"
+WHITENOISE_USE_FINDERS = True
 MEDIA_URL, MEDIA_ROOT = "/media/", BASE_DIR / "media"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")

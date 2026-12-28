@@ -79,19 +79,19 @@ class Command(BaseCommand):
                 "Penilaian Kinerja Kepala Sekolah (PKKS) SMP Muhammadiyah 2 Masaran",
                 "Evaluasi berkala untuk mengukur dan meningkatkan mutu manajerial kepemimpinan sekolah.",
                 "SMP Muhammadiyah 2 Masaran secara berkala melaksanakan agenda evaluasi dan Penilaian Kinerja Kepala Sekolah (PKKS) guna mengukur serta meningkatkan mutu manajerial kepemimpinan di lingkungan sekolah.",
-                timezone.make_aware(datetime(2026, 11, 15, 9, 0)),
+                timezone.make_aware(datetime(2026, 11, 12, 13, 34)),
             ),
             (
                 "Pertemuan Forum Komunikasi dan Koordinasi Sekolah (FKKS) SMP Muhammadiyah Sragen",
                 "Memperkuat sinergi antar-lembaga pendidikan Muhammadiyah di Kabupaten Sragen.",
                 "SMP Muhammadiyah 2 Masaran berpartisipasi aktif dalam pertemuan Forum Komunikasi dan Koordinasi Sekolah (FKKS) SMP Muhammadiyah Kabupaten Sragen untuk memperkuat sinergi antar-lembaga pendidikan Muhammadiyah.",
-                timezone.make_aware(datetime(2026, 10, 10, 9, 0)),
+                timezone.make_aware(datetime(2024, 10, 30, 11, 31)),
             ),
             (
                 "Pesantren Kilat dan Berbagi Takjil On The Road",
                 "Kegiatan keagamaan dan sosial siswa kelas 7, 8, dan 9 menyemarakkan Ramadhan.",
                 "Kegiatan maraton keagamaan dan sosial berupa Pesantren Kilat serta Berbagi Takjil On The Road yang melibatkan siswa-siswi kelas 7, 8, dan 9 dalam rangka menyemarakkan bulan suci Ramadhan.",
-                timezone.make_aware(datetime(2026, 3, 20, 15, 0)),
+                timezone.make_aware(datetime(2024, 4, 2, 7, 0)),
             ),
         ]
         for judul, ringkasan, isi, tgl in berita_list:
@@ -103,6 +103,21 @@ class Command(BaseCommand):
                     "tanggal_terbit": tgl,
                     "status": "terbit",
                 },
+            )
+
+        # Tanggal dari https://smpmuh2masaran.sch.id (diambil 28 Desember 2026).
+        # Sumber tidak mencantumkan jam, jadi diisi 00.00.
+        sekolah = "SMP Muhammadiyah 2 Masaran"
+        agenda_list = [
+            ("Penilaian Kinerja Kepala Sekolah Tahun 2026", datetime(2026, 11, 12), sekolah),
+            ("Evaluasi Kinerja Kepala Sekolah Tahun 2024", datetime(2024, 11, 16), sekolah),
+            ("Pertemuan FKKS SMP Muhammadiyah Kabupaten Sragen", datetime(2024, 10, 30), sekolah),
+            ("Berbagi Takjil On The Road", datetime(2024, 4, 1), ""),
+        ]
+        for nama, tgl, tempat in agenda_list:
+            Agenda.objects.update_or_create(
+                nama=nama,
+                defaults={"waktu_mulai": timezone.make_aware(tgl), "tempat": tempat},
             )
 
         Tautan.objects.get_or_create(url="https://muhammadiyah.or.id",

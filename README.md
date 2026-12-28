@@ -85,8 +85,19 @@ Token JWT disimpan di `sessionStorage`, sehingga hilang saat tab ditutup. Risiko
 | Profil, sejarah, alamat, telepon, email, kepala sekolah | https://smpmuh2masaran.sch.id | 28 
 Desember 2026 |
 | Jumlah siswa (355), guru (24), rombel (13) | https://kemendikdasmen.go.id (NPSN 20312887) | 28 Desember 2026 |
-| Program dan berita kegiatan | https://smpmuh2masaran.sch.id | 28 Desember 2026 |
-| <p>Data dan foto guru: smpmuh2masaran.sch.id</p> | 28 Desember 2026|
+| Profil, sejarah, alamat, telepon, email, kepala sekolah | https://smpmuh2masaran.sch.id | 28 Desember 2026 |
+| Data dan foto guru | https://smpmuh2masaran.sch.id/direktori-guru-dan-tenaga-kependidikan | 28 Desember 2026 |
 
 ## Atribusi
 Logo Muhammadiyah: K. H. Siradj Dahlan, vektor oleh Hibensis, via Wikimedia Commons, lisensi CC BY-SA 4.0.
+
+## Objek
+| Keterangan | Isi |
+|---|---|
+| Nama | SMP Muhammadiyah 2 Masaran |
+| Jenis | AUM pendidikan |
+| Wilayah | Masaran, Kabupaten Sragen, Jawa Tengah |
+| Organisasi induk | Majelis Dikdasmen PDM Kabupaten Sragen |
+
+## Kode dari Tugas 1
+Tidak ada.

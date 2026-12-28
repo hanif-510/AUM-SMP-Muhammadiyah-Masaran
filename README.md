@@ -13,7 +13,7 @@ Tugas 2 mata kuliah Pemrograman Web berbasis Framework (TIF1336). Bukan website 
 - Frontend: Vite + React, React Router
 - Database: SQLite (pengembangan), PostgreSQL (Docker dan produksi)
 
-## Arsitektu
+## Arsitektur
 ```mermaid
 flowchart LR
     B["Browser (Pengguna / Pengurus)"] --> FE["Frontend (Vite + React)"]
